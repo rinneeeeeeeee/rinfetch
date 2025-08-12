@@ -1,0 +1,5 @@
+*.exe
+charset.txt
+color.txt
+
+.idea/
